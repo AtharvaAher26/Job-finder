@@ -1,70 +1,51 @@
 Title,Company,Source,Type,Pay,Verified,Matched keywords,No-interview signals,URL
-Forward Deployed Engineer (Intern),Lyceum,Arbeitnow,internship,paid,yes,llm,,https://www.arbeitnow.com/jobs/companies/lyceum/forward-deployed-engineer-intern-berlin-491734
-AI Engineer Intern (x/f/m) - Paris,Doctolib,Arbeitnow,internship,paid,yes,ai engineer; machine learning; artificial intelligence; natural language processing,,https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709
-Data Engineer Intern,Gravis Robotics,Arbeitnow,internship,paid,yes,machine learning; mlops,,https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199
-Senior Software Developer,Loopio Inc.,RemoteOK,role,paid,yes,artificial intelligence; llm; nlp,take-home; home assignment; resume screening,https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202
-Senior Forward Deployed Engineer (United States),Coder Technologies Inc.,RemoteOK,role,paid,yes,llm,take-home,https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209
-"Director, Sales - Retail Merchandising Analytics",NielsenIQ,RemoteOK,role,unpaid,unchecked,artificial intelligence,,https://remoteOK.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221
-"Client Manager, Retail Collaboration",NielsenIQ,RemoteOK,role,unpaid,unchecked,artificial intelligence,,https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220
-"Account Manager, Financial Services Team",NielsenIQ,RemoteOK,role,unpaid,unchecked,artificial intelligence,,https://remoteOK.com/remote-jobs/remote-account-manager-financial-services-team-nielseniq-1138218
-Founding Engineer,3Y Health,RemoteOK,role,unknown,unchecked,llm,,https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213
-Senior Software Engineer,3Y Health,RemoteOK,role,unknown,unchecked,llm,,https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212
-Senior Account Executive (US West),Coder Technologies Inc.,RemoteOK,role,unknown,unchecked,genai,take-home,https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207
-VP of Brand and Communications,Oscilar,RemoteOK,role,paid,unchecked,llm,,https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205
-Account Manager - Poland,ElevenLabs,RemoteOK,role,paid,unchecked,ai/ml,,https://remoteOK.com/remote-jobs/remote-account-manager-poland-elevenlabs-1138204
-Partner Sales Manager - EMEA Central (Eastern Europe),Snowflake,RemoteOK,role,paid,unchecked,ai/ml,,https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198
-Account Manager - UK/I,ElevenLabs,RemoteOK,role,paid,unchecked,ai/ml,,https://remoteOK.com/remote-jobs/remote-account-manager-uk-i-elevenlabs-1138194
-"Director, Demand Generation",ClickUp,RemoteOK,role,paid,unchecked,machine learning; artificial intelligence,,https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192
-DevOps/ML Engineer (m/f/d),Machine Learning Reply,Arbeitnow,role,unknown,unchecked,ml engineer; machine learning; artificial intelligence; mlops,,https://www.arbeitnow.com/jobs/companies/machine-learning-reply/devops-ml-engineer-munich-426412
-Forward Deployed Engineer,Auterion,Arbeitnow,role,unknown,unchecked,computer vision,,https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-241073
-Staff Backend Engineer - Search Features & APIs (SABR),Constructor,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585
-Software Engineer (all genders) DE,BSI Software,Arbeitnow,role,unknown,unchecked,machine learning,,https://www.arbeitnow.com/jobs/companies/bsi-software/software-engineer-all-genders-de-darmstadt-127090
-Senior IT Business Analyst Insurance (all genders) DE,BSI Software,Arbeitnow,role,unknown,unchecked,machine learning,,https://www.arbeitnow.com/jobs/companies/bsi-software/senior-it-business-analyst-insurance-all-genders-de-dusseldorf-356866
-Web Frontend Developer (all genders) DE,BSI Software,Arbeitnow,role,unknown,unchecked,machine learning,,https://www.arbeitnow.com/jobs/companies/bsi-software/web-frontend-developer-all-genders-de-hamburg-44672
-Senior Java Entwickler:in / Java Developer Backend (w/m/d),BBHT Beratungsgesellschaft mbH & Co. KG,Arbeitnow,role,unknown,unchecked,llm,,https://www.arbeitnow.com/jobs/companies/bbht-beratungsgesellschaft-mbh-co-kg/remote-senior-java-entwicklerin-java-developer-backend-munster-324776
-Senior Solutions Engineer (Remote Europe),N8N,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.com/jobs/companies/n8n/senior-solutions-engineer-remote-europe-berlin-227807
-Machine Learning Engineer – Models in Production (m/f/d),advanced engineering GmbH,Arbeitnow,role,unknown,unchecked,machine learning; mlops,,https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/machine-learning-engineer-models-in-production-munich-57266
-Founding Software Engineer,Odin,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.co.uk/jobs/companies/odin/founding-software-engineer-london-399959
-Head of Product,Apexx,Arbeitnow,role,paid,unchecked,ai/ml,,https://www.arbeitnow.co.uk/jobs/companies/apexx/head-of-product-farringdon-480754
-Growth Engineer,Lovable,Arbeitnow,role,unknown,unchecked,llm,,https://www.arbeitnow.co.uk/jobs/companies/lovable/growth-engineer-london-414989
-Data Science Lead,Elliptic,Arbeitnow,role,paid,unchecked,machine learning; llm,,https://www.arbeitnow.co.uk/jobs/companies/elliptic/data-science-lead-london-united-kingdom-209156
-Strategic Account Executive 3 (Central EMEA),Twilio,Arbeitnow,role,unpaid,unchecked,artificial intelligence,text-based,https://www.arbeitnow.co.uk/jobs/companies/twilio/strategic-account-executive-3-central-emea-spain-ireland-229783
-Senior Strategic Account Executive (Central EMEA),Twilio,Arbeitnow,role,unpaid,unchecked,artificial intelligence,text-based,https://www.arbeitnow.co.uk/jobs/companies/twilio/senior-strategic-account-executive-central-emea-spain-ireland-255871
-Atamis - Director of Product and Technology,Banyansoftware,Arbeitnow,role,paid,unchecked,artificial intelligence,,https://www.arbeitnow.co.uk/jobs/companies/banyansoftware/atamis-director-of-product-and-technology-cardiff-london-153706
-Staff Research Engineer,Graphcore,Arbeitnow,role,paid,unchecked,machine learning; deep learning; artificial intelligence,,https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-research-engineer-bristol-cambridge-london-8126
-Interim Financial Controller,Ultralytics,Arbeitnow,role,paid,unchecked,computer vision,,https://www.arbeitnow.co.uk/jobs/companies/ultralytics/interim-financial-controller-london-441396
-Enterprise Account Executive,Ultralytics,Arbeitnow,role,paid,unchecked,machine learning; computer vision,,https://www.arbeitnow.co.uk/jobs/companies/ultralytics/enterprise-account-executive-london-436924
-Senior Software Engineer,Keyloop,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-software-engineer-uk-petersfield-165625
-Senior Machine Learning Engineering Manager - Content Platform,Spotify,Arbeitnow,role,unknown,unchecked,machine learning; nlp,,https://www.arbeitnow.co.uk/jobs/companies/spotify/senior-machine-learning-engineering-manager-content-platform-london-55273
-AI Engineer (Manipulation) H/F,Marsorobotics,Arbeitnow,role,paid,unchecked,ai engineer; deep learning; ai/ml,,https://www.arbeitnow.fr/jobs/companies/marsorobotics/ai-engineer-manipulation-h-f-paris-296513
-AI Engineer (Perception) H/F,Marsorobotics,Arbeitnow,role,paid,unchecked,ai engineer; deep learning; computer vision; ai/ml,,https://www.arbeitnow.fr/jobs/companies/marsorobotics/ai-engineer-perception-h-f-paris-480223
-INTESCIA - DATA SCIENTIST (H/F) - Stage MASTER II (6 mois),INTESCIA GROUP,Arbeitnow,role,paid,unchecked,large language model; nlp; data scientist,,https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-data-scientist-h-f-stage-master-ii-6-mois-carquefou-238178
-"Software Engineer, Clinical AI Devices",DeepHealth,Arbeitnow,role,paid,unchecked,deep learning,,https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322
-Senior Forward Deployed Engineer,UiPath,Arbeitnow,role,unknown,unchecked,llm,,https://www.arbeitnow.fr/jobs/companies/uipath/senior-forward-deployed-engineer-paris-152510
-Senior/Staff AI Engineer - Python (x/f/m),Doctolib,Arbeitnow,role,paid,unchecked,ai engineer; machine learning; llm,,https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-ai-engineer-python-levallois-perret-69448
-Senior AI Engineer,Qonto,Arbeitnow,role,unknown,unchecked,ai engineer; llm,,https://www.arbeitnow.fr/jobs/companies/qonto/senior-ai-engineer-paris-215372
-Lead AI Engineer - CDI Paris - Theodo Data & IA,Theodo,Arbeitnow,role,paid,unchecked,ai engineer,,https://www.arbeitnow.fr/jobs/companies/theodo/lead-ai-engineer-cdi-paris-theodo-data-ia-296283
-Talent Acquisition Science - EMEA,Mistral.ai,Arbeitnow,role,paid,unchecked,ai/ml,,https://www.arbeitnow.fr/jobs/companies/mistralai/talent-acquisition-science-emea-paris-21172
-M&A & Equity Financing Legal Counsel,Mistral.ai,Arbeitnow,role,paid,unchecked,machine learning; artificial intelligence; llm; natural language processing,,https://www.arbeitnow.fr/jobs/companies/mistralai/ma-equity-financing-legal-counsel-paris-174768
-Financial Mathematician Behavioral Finance / Fund Operations,coni+partner AG,Arbeitnow,role,unknown,unchecked,data scientist,,https://www.arbeitnow.ch/jobs/companies/conipartner-ag/financial-mathematician-behavioral-finance-fund-operations-zurich-202078
-Quantitative Analyst Behavioral Finance / Fund Investments,coni+partner AG,Arbeitnow,role,unknown,unchecked,data scientist,,https://www.arbeitnow.ch/jobs/companies/conipartner-ag/quantitative-analyst-behavioral-finance-fund-investments-zurich-391974
-Senior AI Engineer (Java / Spring Boot / Kafka),QuBit Consulting & Solutions AG,Arbeitnow,role,unknown,unchecked,ai engineer; llm; mlops; prompt engineer,,https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031
-Senior OT / SCADA & Automation Engineer (80–100%),cross-ING AG,Arbeitnow,role,unknown,unchecked,automation engineer,,https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/senior-ot-scada-automation-engineer-80-100-villigen-486352
-Multi-Agents Mission Planning Engineer,Harmattan Ai,Arbeitnow,role,paid,unchecked,ai/ml,,https://www.arbeitnow.ch/jobs/companies/harmattan-ai/multi-agents-mission-planning-engineer-zurich-475158
-Multi-Agents Mission Planning Engineer,Harmattan Ai,Arbeitnow,role,paid,unchecked,ai/ml,,https://www.arbeitnow.ch/jobs/companies/harmattan-ai/multi-agents-mission-planning-engineer-lausanne-29618
-GNC Engineer - Reinforcement Learning,Harmattan Ai,Arbeitnow,role,paid,unchecked,machine learning,,https://www.arbeitnow.ch/jobs/companies/harmattan-ai/gnc-engineer-reinforcement-learning-zurich-319521
-GNC Engineer - Reinforcement Learning,Harmattan Ai,Arbeitnow,role,paid,unchecked,machine learning,,https://www.arbeitnow.ch/jobs/companies/harmattan-ai/gnc-engineer-reinforcement-learning-lausanne-413692
-Aerodynamics Methodology and Software Engineer,Harmattan Ai,Arbeitnow,role,paid,unchecked,machine learning; llm,,https://www.arbeitnow.ch/jobs/companies/harmattan-ai/aerodynamics-methodology-and-software-engineer-lausanne-418375
-Junior Data & AI Engineer (Finance),Prosus,Arbeitnow,role,paid,unchecked,ai engineer; machine learning; llm; genai,,https://www.arbeitnow.nl/jobs/companies/prosus/junior-data-ai-engineer-finance-amsterdam-39987
-AI Engineer,Cefetra Group BV,Arbeitnow,role,paid,unchecked,ai engineer; llm; large language model,,https://www.arbeitnow.nl/jobs/companies/cefetra-group-bv/ai-engineer-rotterdam-303730
-"Senior Manager, Capability Engineering & Customer Training, EMEA",databricks,Arbeitnow,role,unknown,unchecked,generative ai,,https://www.arbeitnow.nl/jobs/companies/databricks/senior-manager-capability-engineering-customer-training-emea-amsterdam-390385
-QA Engineer (EN),YoungOnes,Arbeitnow,role,paid,unchecked,automation engineer; test automation,,https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-en-breda-216701
-QA Engineer (NL),YoungOnes,Arbeitnow,role,paid,unchecked,automation engineer; test automation,,https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-nl-breda-74273
-Stage AI Developer,ACT.agency,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.nl/jobs/companies/actagency/stage-ai-developer-amsterdam-308062
-MetaMask: NOC Engineer,MetaMask,WeWorkRemotely,role,unknown,unchecked,artificial intelligence,,https://weworkremotely.com/remote-jobs/metamask-noc-engineer
-Principal / Tech Lead Data Scientist,Dante Security,Next Play,role,unknown,unchecked,data scientist,,https://nextplay.so/jobs/e0629078-c04f-4cfc-b1e4-603731a1c0cd
-"Data Scientist, Education Systems and Policy",American Institutes for Research,Himalayas,role,unknown,unchecked,data scientist,,https://himalayas.app/companies/american-institutes-for-research/jobs/data-scientist-education-systems-and-policy-1373556206
-Machine Learning Engineer,Fusemachines,Himalayas,role,unknown,unchecked,machine learning; llm,,https://himalayas.app/companies/fusemachines/jobs/machine-learning-engineer-4645504125
-Senior Databricks AI Engineer,Look4IT,Himalayas,role,unknown,unchecked,ai engineer,,https://himalayas.app/companies/look4it/jobs/senior-databricks-ai-engineer
-Junior Full Stack AI Engineer,Mogo Finance Technology Inc.,Himalayas,role,unknown,unchecked,ai engineer,,https://himalayas.app/companies/mogo-finance-technology-inc/jobs/junior-full-stack-ai-engineer
-Machine Learning & AI Internship,Pennylane,Next Play,internship,unknown,no,machine learning,,https://nextplay.so/jobs/2cc07e28-26f9-4ebf-8b98-e02c356dbae1
+Senior Data Scientist,Duck Duck Go,Arbeitnow,role,paid,yes,artificial intelligence; llm; nlp; data scientist,test project,https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639
+Principal AI translation architect 200 languages Rust,Travoom,RemoteOK,role,unknown,unchecked,llm,,https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249
+"Senior Research Director, Customer Success",NielsenIQ,RemoteOK,role,unpaid,unchecked,artificial intelligence,,https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245
+Senior Solution Engineer,Snowflake,RemoteOK,role,paid,unchecked,machine learning,,https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244
+Commercial Counsel - Germany,ElevenLabs,RemoteOK,role,paid,unchecked,artificial intelligence,,https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243
+"Data Scientist, Enterprise Analytics",GitLab,RemoteOK,role,paid,unchecked,machine learning; data scientist; mlops,,https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232
+Senior Data Engineer,Lemon.io,RemoteOK,role,unknown,unchecked,ai engineer; machine learning; llm; mlops,,https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229
+Senior Deployment Engineer,celonis,Arbeitnow,role,unpaid,unchecked,artificial intelligence,,https://www.arbeitnow.com/jobs/companies/celonis/senior-deployment-engineer-munich-437788
+Lead Deployment Architect - AI,celonis,Arbeitnow,role,unpaid,unchecked,artificial intelligence,,https://www.arbeitnow.com/jobs/companies/celonis/lead-deployment-architect-ai-munich-390164
+Senior ATE Test Engineer (f/m/d),Black Semiconductor GmbH,Arbeitnow,role,unknown,unchecked,test automation,,https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-ate-test-engineer-aachen-260796
+Senior Software Engineer (m/f/d),autoscout24,Arbeitnow,role,unknown,unchecked,llm,,https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968
+"Lead Product Manager, AI (m/f/d)",autoscout24,Arbeitnow,role,unknown,unchecked,generative ai; genai,,https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183
+Senior Solutions Architect,mongodb,Arbeitnow,role,unknown,unchecked,generative ai; ai/ml,,https://www.arbeitnow.com/jobs/companies/mongodb/senior-solutions-architect-46499
+Staff Data Scientist,Almedia,Arbeitnow,role,paid,unchecked,data scientist,,https://www.arbeitnow.com/jobs/companies/almedia/staff-data-scientist-berlin-499659
+Senior/Staff Platform Engineer (m/f/x),Cortea AI,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-platform-engineer-berlin-329053
+"Senior/Staff AI Engineer, Quality & Evals (m/f/x)",Cortea AI,Arbeitnow,role,paid,unchecked,ai engineer; llm,,https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-ai-engineer-quality-evals-berlin-73202
+Senior/Staff Product Engineer (m/f/x),Cortea AI,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-product-engineer-berlin-358928
+KI Business Analyst Financial Services (m/w/d),tomoro GmbH,Arbeitnow,role,unknown,unchecked,llm; genai,,https://www.arbeitnow.com/jobs/companies/tomoro-gmbh/ki-business-analyst-financial-services-frankfurt-am-main-30448
+Pathologist (AI & Digital Pathology),Mindpeak,Arbeitnow,role,paid,unchecked,ai/ml,,https://www.arbeitnow.com/jobs/companies/mindpeak/pathologist-ai-digital-pathology-hamburg-324113
+Computational Engineer,Proxima Fusion GmbH,Arbeitnow,role,paid,unchecked,machine learning,,https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/computational-engineer-munich-48946
+"Scientist, Model Validation and Experimental Data Analysis",Proxima Fusion GmbH,Arbeitnow,role,paid,unchecked,machine learning,,https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/scientist-model-validation-and-experimental-data-analysis-munich-452239
+"Senior Counsel, EMEA Employment",veeamsoftware,Arbeitnow,role,unpaid,unchecked,llm,,https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831
+"Regional Sales Director, Data Security - EMEA & APJ",zscaler,Arbeitnow,role,unknown,unchecked,ai/ml,,https://www.arbeitnow.co.uk/jobs/companies/zscaler/regional-sales-director-data-security-emea-apj-340868
+Growth generalist,Slingshotai,Arbeitnow,role,paid,unchecked,machine learning,,https://www.arbeitnow.co.uk/jobs/companies/slingshotai/growth-generalist-london-188915
+Product Engineer (Backend),Granola,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.co.uk/jobs/companies/granola/product-engineer-backend-old-street-30386
+"Data Scientist, Enterprise Analytics",gitlab,Arbeitnow,role,paid,unchecked,machine learning; data scientist; mlops,,https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606
+Senior HW Engineer – Signal and Power Integrity,Lumai,Arbeitnow,role,unknown,unchecked,machine learning,,https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-signal-and-power-integrity-headington-oxford-336606
+Senior HW Engineer – PCB Analog Design,Lumai,Arbeitnow,role,unknown,unchecked,machine learning,,https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-pcb-analog-design-headington-oxford-239890
+Creative Strategist & Producer (Meta Ads),Nous,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.co.uk/jobs/companies/nous/creative-strategist-producer-meta-ads-london-49522
+"Strategy Director - Creative Strategy, Financial Services",oliver,Arbeitnow,role,unknown,unchecked,artificial intelligence; genai,,https://www.arbeitnow.co.uk/jobs/companies/oliver/strategy-director-creative-strategy-financial-services-london-302482
+Senior Engineer,Kaluza,Arbeitnow,role,paid,unchecked,machine learning,,https://www.arbeitnow.co.uk/jobs/companies/kaluza/senior-engineer-edinburgh-467382
+Senior Account Executive Life Sciences & Pharma,celonis,Arbeitnow,role,unpaid,unchecked,artificial intelligence,,https://www.arbeitnow.fr/jobs/companies/celonis/senior-account-executive-life-sciences-pharma-paris-130661
+Customer Success Specialist - France,Nabla,Arbeitnow,role,unknown,unchecked,generative ai,,https://www.arbeitnow.fr/jobs/companies/nabla/customer-success-specialist-france-paris-205617
+Voice Talent Required - French (female) - Remote,LILT (Production),Arbeitnow,role,paid,unchecked,artificial intelligence,,https://www.arbeitnow.fr/jobs/companies/lilt-production/voice-talent-required-french-female-remote-paris-191483
+"Senior Software Engineer, Understanding",Algolia,Arbeitnow,role,paid,unchecked,machine learning,,https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133
+"Account Executive, New Business",Anaplan,Arbeitnow,role,paid,unchecked,artificial intelligence,,https://www.arbeitnow.fr/jobs/companies/anaplan/account-executive-new-business-paris-321140
+Senior Data Product Manager - Growth,Voodoo,Arbeitnow,role,paid,unchecked,machine learning; data scientist,,https://www.arbeitnow.fr/jobs/companies/voodoo/senior-data-product-manager-growth-paris-103784
+Senior Software Engineer — AI-Native Engineering (XTM Foundation),Filigran,Arbeitnow,role,unpaid,unchecked,llm,,https://www.arbeitnow.fr/jobs/companies/filigran/senior-software-engineer-ai-native-engineering-xtm-foundation-france-305182
+Senior AI Engineer Kunden-Service,QuBit Consulting & Solutions AG,Arbeitnow,role,unknown,unchecked,ai engineer; llm; generative ai; mlops; prompt engineer,,https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704
+Senior IT & Cybersecurity Auditor,SwissPeak Partners GmbH,Arbeitnow,role,unknown,unchecked,machine learning; artificial intelligence,,https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-136802
+AI Software Architect,SwissPeak Partners GmbH,Arbeitnow,role,unknown,unchecked,machine learning,,https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/ai-software-architect-zurich-481996
+Embedded Controls Software Engineer,DeWarmte,Arbeitnow,role,paid,unchecked,llm,,https://www.arbeitnow.nl/jobs/companies/dewarmte/embedded-controls-software-engineer-the-hague-233662
+Lemon.io: Senior Magento Developer,Lemon.io,WeWorkRemotely,role,unknown,unchecked,machine learning; llm; mlops; qa automation,,https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer
+BeyondTrust: Sr Sales Ops Analyst,BeyondTrust,WeWorkRemotely,role,paid,unchecked,ai/ml,,https://weworkremotely.com/remote-jobs/beyondtrust-sr-sales-ops-analyst
+Anthropic: Data Center Controls Engineer,Anthropic,WeWorkRemotely,role,paid,unchecked,ai/ml,,https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer
+"Senior Machine Learning Engineer, User Simulation and Advanced Synthetic Data Ge",NVIDIA,Himalayas,role,unknown,unchecked,machine learning,,https://himalayas.app/companies/nvidia/jobs/senior-machine-learning-engineer-user-simulation-and-advanced-synthetic-data-ge
+"Senior AI/ML Engineer (GenAI, AWS)",Provectus,Himalayas,role,unknown,unchecked,ml engineer; genai; ai/ml,,https://himalayas.app/companies/provectus/jobs/senior-ai-ml-engineer-genai-aws-5990565264
+Principal Data Scientist - Insights & Intelligence (i2),Northrop Grumman,Himalayas,role,unknown,unchecked,data scientist,,https://himalayas.app/companies/northrop-grumman/jobs/principal-data-scientist-insights-intelligence-i2
+"Senior AI/ML Engineer (GenAI, AWS)",Provectus,Himalayas,role,unknown,unchecked,ml engineer; genai; ai/ml,,https://himalayas.app/companies/provectus/jobs/senior-ai-ml-engineer-genai-aws
+Vietnamese Language Specialist – AI Trainer,Invisible Technologies,Himalayas,role,unknown,unchecked,nlp,,https://himalayas.app/companies/inv/jobs/vietnamese-language-specialist-ai-trainer

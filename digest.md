@@ -1,368 +1,261 @@
-# Job digest — 28 Nov 2026, 12:04 PM UTC
+# Job digest — 29 Nov 2026, 12:18 PM UTC
 
-Scanned 142 postings across 6 sources, 80 new, 69 matched your roles.
+Scanned 150 postings across 6 sources, 55 new, 50 matched your roles.
 
-## 🎓 Internships (paid first) (3)
+## 🎯 Likely test/resume-based selection (no-interview signals) (1)
 
-### Forward Deployed Engineer (Intern) @ Lyceum 🎓
+### Senior Data Scientist @ Duck Duck Go
 - **Source:** Arbeitnow · **Pay:** 💰 paid · ✔ verified
-- **Matched:** llm
-- **Verify note:** check before applying: Working Student — usually tied to enrolment at a university in the named city/country, check remote/location before applying; pay corrected from snippet label unknown → paid (full posting text)
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/lyceum/forward-deployed-engineer-intern-berlin-491734)
+- **Matched:** artificial intelligence, llm, nlp, data scientist
+- **No-interview signals:** test project
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639)
 
-### AI Engineer Intern (x/f/m) - Paris @ Doctolib 🎓
-- **Source:** Arbeitnow · **Pay:** 💰 paid · ✔ verified
-- **Matched:** ai engineer, machine learning, artificial intelligence, natural language processing
-- **Verify note:** check before applying: mentions hybrid working; pay corrected from snippet label unknown → paid (full posting text)
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709)
+## 📌 Other matching roles (check selection process yourself) (49)
 
-### Data Engineer Intern @ Gravis Robotics 🎓
-- **Source:** Arbeitnow · **Pay:** 💰 paid · ✔ verified
-- **Matched:** machine learning, mlops
-- **Verify note:** pay corrected from snippet label unknown → paid (full posting text)
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199)
-
-## 🎯 Likely test/resume-based selection (no-interview signals) (2)
-
-### Senior Software Developer @ Loopio Inc.
-- **Source:** RemoteOK · **Pay:** 💰 paid · ✔ verified
-- **Matched:** artificial intelligence, llm, nlp
-- **Verify note:** pay corrected from snippet label unknown → paid (full posting text)
-- **No-interview signals:** take-home, home assignment, resume screening
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202)
-
-### Senior Forward Deployed Engineer (United States) @ Coder Technologies Inc.
-- **Source:** RemoteOK · **Pay:** 💰 paid · ✔ verified
-- **Matched:** llm
-- **Verify note:** pay corrected from snippet label unknown → paid (full posting text)
-- **No-interview signals:** take-home
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209)
-
-## 📌 Other matching roles (check selection process yourself) (63)
-
-### Director, Sales - Retail Merchandising Analytics @ NielsenIQ
-- **Source:** RemoteOK · **Pay:** 🆓 unpaid
-- **Matched:** artificial intelligence
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-director-sales-retail-merchandising-analytics-nielseniq-1138221)
-
-### Client Manager, Retail Collaboration @ NielsenIQ
-- **Source:** RemoteOK · **Pay:** 🆓 unpaid
-- **Matched:** artificial intelligence
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-client-manager-retail-collaboration-nielseniq-1138220)
-
-### Account Manager, Financial Services Team @ NielsenIQ
-- **Source:** RemoteOK · **Pay:** 🆓 unpaid
-- **Matched:** artificial intelligence
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-account-manager-financial-services-team-nielseniq-1138218)
-
-### Founding Engineer @ 3Y Health
+### Principal AI translation architect 200 languages Rust @ Travoom
 - **Source:** RemoteOK · **Pay:** ❓ pay unknown
 - **Matched:** llm
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213)
+- [Apply / details](https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249)
 
-### Senior Software Engineer @ 3Y Health
+### Senior Research Director, Customer Success @ NielsenIQ
+- **Source:** RemoteOK · **Pay:** 🆓 unpaid
+- **Matched:** artificial intelligence
+- [Apply / details](https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245)
+
+### Senior Solution Engineer @ Snowflake
+- **Source:** RemoteOK · **Pay:** 💰 paid
+- **Matched:** machine learning
+- [Apply / details](https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244)
+
+### Commercial Counsel - Germany @ ElevenLabs
+- **Source:** RemoteOK · **Pay:** 💰 paid
+- **Matched:** artificial intelligence
+- [Apply / details](https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243)
+
+### Data Scientist, Enterprise Analytics @ GitLab
+- **Source:** RemoteOK · **Pay:** 💰 paid
+- **Matched:** machine learning, data scientist, mlops
+- [Apply / details](https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232)
+
+### Senior Data Engineer @ Lemon.io
 - **Source:** RemoteOK · **Pay:** ❓ pay unknown
-- **Matched:** llm
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212)
+- **Matched:** ai engineer, machine learning, llm, mlops
+- [Apply / details](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229)
 
-### Senior Account Executive (US West) @ Coder Technologies Inc.
-- **Source:** RemoteOK · **Pay:** ❓ pay unknown
-- **Matched:** genai
-- **No-interview signals:** take-home
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207)
-
-### VP of Brand and Communications @ Oscilar
-- **Source:** RemoteOK · **Pay:** 💰 paid
-- **Matched:** llm
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205)
-
-### Account Manager - Poland @ ElevenLabs
-- **Source:** RemoteOK · **Pay:** 💰 paid
-- **Matched:** ai/ml
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-account-manager-poland-elevenlabs-1138204)
-
-### Partner Sales Manager - EMEA Central (Eastern Europe) @ Snowflake
-- **Source:** RemoteOK · **Pay:** 💰 paid
-- **Matched:** ai/ml
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198)
-
-### Account Manager - UK/I @ ElevenLabs
-- **Source:** RemoteOK · **Pay:** 💰 paid
-- **Matched:** ai/ml
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-account-manager-uk-i-elevenlabs-1138194)
-
-### Director, Demand Generation @ ClickUp
-- **Source:** RemoteOK · **Pay:** 💰 paid
-- **Matched:** machine learning, artificial intelligence
-- [Apply / details](https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192)
-
-### DevOps/ML Engineer (m/f/d) @ Machine Learning Reply
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** ml engineer, machine learning, artificial intelligence, mlops
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/machine-learning-reply/devops-ml-engineer-munich-426412)
-
-### Forward Deployed Engineer @ Auterion
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** computer vision
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-241073)
-
-### Staff Backend Engineer - Search Features & APIs (SABR) @ Constructor
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** llm
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585)
-
-### Software Engineer (all genders) DE @ BSI Software
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** machine learning
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/bsi-software/software-engineer-all-genders-de-darmstadt-127090)
-
-### Senior IT Business Analyst Insurance (all genders) DE @ BSI Software
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** machine learning
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/bsi-software/senior-it-business-analyst-insurance-all-genders-de-dusseldorf-356866)
-
-### Web Frontend Developer (all genders) DE @ BSI Software
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** machine learning
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/bsi-software/web-frontend-developer-all-genders-de-hamburg-44672)
-
-### Senior Java Entwickler:in / Java Developer Backend (w/m/d) @ BBHT Beratungsgesellschaft mbH & Co. KG
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** llm
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/bbht-beratungsgesellschaft-mbh-co-kg/remote-senior-java-entwicklerin-java-developer-backend-munster-324776)
-
-### Senior Solutions Engineer (Remote Europe) @ N8N
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** llm
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/n8n/senior-solutions-engineer-remote-europe-berlin-227807)
-
-### Machine Learning Engineer – Models in Production (m/f/d) @ advanced engineering GmbH
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** machine learning, mlops
-- [Apply / details](https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/machine-learning-engineer-models-in-production-munich-57266)
-
-### Founding Software Engineer @ Odin
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** llm
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/odin/founding-software-engineer-london-399959)
-
-### Head of Product @ Apexx
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai/ml
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/apexx/head-of-product-farringdon-480754)
-
-### Growth Engineer @ Lovable
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** llm
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/lovable/growth-engineer-london-414989)
-
-### Data Science Lead @ Elliptic
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** machine learning, llm
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/elliptic/data-science-lead-london-united-kingdom-209156)
-
-### Strategic Account Executive 3 (Central EMEA) @ Twilio
+### Senior Deployment Engineer @ celonis
 - **Source:** Arbeitnow · **Pay:** 🆓 unpaid
 - **Matched:** artificial intelligence
-- **No-interview signals:** text-based
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/twilio/strategic-account-executive-3-central-emea-spain-ireland-229783)
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/celonis/senior-deployment-engineer-munich-437788)
 
-### Senior Strategic Account Executive (Central EMEA) @ Twilio
+### Lead Deployment Architect - AI @ celonis
 - **Source:** Arbeitnow · **Pay:** 🆓 unpaid
 - **Matched:** artificial intelligence
-- **No-interview signals:** text-based
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/twilio/senior-strategic-account-executive-central-emea-spain-ireland-255871)
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/celonis/lead-deployment-architect-ai-munich-390164)
 
-### Atamis - Director of Product and Technology @ Banyansoftware
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** artificial intelligence
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/banyansoftware/atamis-director-of-product-and-technology-cardiff-london-153706)
-
-### Staff Research Engineer @ Graphcore
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** machine learning, deep learning, artificial intelligence
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-research-engineer-bristol-cambridge-london-8126)
-
-### Interim Financial Controller @ Ultralytics
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** computer vision
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/ultralytics/interim-financial-controller-london-441396)
-
-### Enterprise Account Executive @ Ultralytics
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** machine learning, computer vision
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/ultralytics/enterprise-account-executive-london-436924)
-
-### Senior Software Engineer @ Keyloop
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** llm
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-software-engineer-uk-petersfield-165625)
-
-### Senior Machine Learning Engineering Manager - Content Platform @ Spotify
+### Senior ATE Test Engineer (f/m/d) @ Black Semiconductor GmbH
 - **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** machine learning, nlp
-- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/spotify/senior-machine-learning-engineering-manager-content-platform-london-55273)
+- **Matched:** test automation
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-ate-test-engineer-aachen-260796)
 
-### AI Engineer (Manipulation) H/F @ Marsorobotics
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai engineer, deep learning, ai/ml
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/marsorobotics/ai-engineer-manipulation-h-f-paris-296513)
-
-### AI Engineer (Perception) H/F @ Marsorobotics
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai engineer, deep learning, computer vision, ai/ml
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/marsorobotics/ai-engineer-perception-h-f-paris-480223)
-
-### INTESCIA - DATA SCIENTIST (H/F) - Stage MASTER II (6 mois) @ INTESCIA GROUP
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** large language model, nlp, data scientist
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/intescia-group/intescia-data-scientist-h-f-stage-master-ii-6-mois-carquefou-238178)
-
-### Software Engineer, Clinical AI Devices @ DeepHealth
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** deep learning
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322)
-
-### Senior Forward Deployed Engineer @ UiPath
+### Senior Software Engineer (m/f/d) @ autoscout24
 - **Source:** Arbeitnow · **Pay:** ❓ pay unknown
 - **Matched:** llm
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/uipath/senior-forward-deployed-engineer-paris-152510)
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968)
 
-### Senior/Staff AI Engineer - Python (x/f/m) @ Doctolib
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai engineer, machine learning, llm
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-ai-engineer-python-levallois-perret-69448)
-
-### Senior AI Engineer @ Qonto
+### Lead Product Manager, AI (m/f/d) @ autoscout24
 - **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** generative ai, genai
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183)
+
+### Senior Solutions Architect @ mongodb
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** generative ai, ai/ml
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/mongodb/senior-solutions-architect-46499)
+
+### Staff Data Scientist @ Almedia
+- **Source:** Arbeitnow · **Pay:** 💰 paid
+- **Matched:** data scientist
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/almedia/staff-data-scientist-berlin-499659)
+
+### Senior/Staff Platform Engineer (m/f/x) @ Cortea AI
+- **Source:** Arbeitnow · **Pay:** 💰 paid
+- **Matched:** llm
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-platform-engineer-berlin-329053)
+
+### Senior/Staff AI Engineer, Quality & Evals (m/f/x) @ Cortea AI
+- **Source:** Arbeitnow · **Pay:** 💰 paid
 - **Matched:** ai engineer, llm
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/qonto/senior-ai-engineer-paris-215372)
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-ai-engineer-quality-evals-berlin-73202)
 
-### Lead AI Engineer - CDI Paris - Theodo Data & IA @ Theodo
+### Senior/Staff Product Engineer (m/f/x) @ Cortea AI
 - **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai engineer
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/theodo/lead-ai-engineer-cdi-paris-theodo-data-ia-296283)
+- **Matched:** llm
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-product-engineer-berlin-358928)
 
-### Talent Acquisition Science - EMEA @ Mistral.ai
+### KI Business Analyst Financial Services (m/w/d) @ tomoro GmbH
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** llm, genai
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/tomoro-gmbh/ki-business-analyst-financial-services-frankfurt-am-main-30448)
+
+### Pathologist (AI & Digital Pathology) @ Mindpeak
 - **Source:** Arbeitnow · **Pay:** 💰 paid
 - **Matched:** ai/ml
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/mistralai/talent-acquisition-science-emea-paris-21172)
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/mindpeak/pathologist-ai-digital-pathology-hamburg-324113)
 
-### M&A & Equity Financing Legal Counsel @ Mistral.ai
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** machine learning, artificial intelligence, llm, natural language processing
-- [Apply / details](https://www.arbeitnow.fr/jobs/companies/mistralai/ma-equity-financing-legal-counsel-paris-174768)
-
-### Financial Mathematician Behavioral Finance / Fund Operations @ coni+partner AG
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** data scientist
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/conipartner-ag/financial-mathematician-behavioral-finance-fund-operations-zurich-202078)
-
-### Quantitative Analyst Behavioral Finance / Fund Investments @ coni+partner AG
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** data scientist
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/conipartner-ag/quantitative-analyst-behavioral-finance-fund-investments-zurich-391974)
-
-### Senior AI Engineer (Java / Spring Boot / Kafka) @ QuBit Consulting & Solutions AG
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** ai engineer, llm, mlops, prompt engineer
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031)
-
-### Senior OT / SCADA & Automation Engineer (80–100%) @ cross-ING AG
-- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
-- **Matched:** automation engineer
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/senior-ot-scada-automation-engineer-80-100-villigen-486352)
-
-### Multi-Agents Mission Planning Engineer @ Harmattan Ai
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai/ml
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/harmattan-ai/multi-agents-mission-planning-engineer-zurich-475158)
-
-### Multi-Agents Mission Planning Engineer @ Harmattan Ai
-- **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai/ml
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/harmattan-ai/multi-agents-mission-planning-engineer-lausanne-29618)
-
-### GNC Engineer - Reinforcement Learning @ Harmattan Ai
+### Computational Engineer @ Proxima Fusion GmbH
 - **Source:** Arbeitnow · **Pay:** 💰 paid
 - **Matched:** machine learning
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/harmattan-ai/gnc-engineer-reinforcement-learning-zurich-319521)
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/computational-engineer-munich-48946)
 
-### GNC Engineer - Reinforcement Learning @ Harmattan Ai
+### Scientist, Model Validation and Experimental Data Analysis @ Proxima Fusion GmbH
 - **Source:** Arbeitnow · **Pay:** 💰 paid
 - **Matched:** machine learning
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/harmattan-ai/gnc-engineer-reinforcement-learning-lausanne-413692)
+- [Apply / details](https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/scientist-model-validation-and-experimental-data-analysis-munich-452239)
 
-### Aerodynamics Methodology and Software Engineer @ Harmattan Ai
+### Senior Counsel, EMEA Employment @ veeamsoftware
+- **Source:** Arbeitnow · **Pay:** 🆓 unpaid
+- **Matched:** llm
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831)
+
+### Regional Sales Director, Data Security - EMEA & APJ @ zscaler
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** ai/ml
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/zscaler/regional-sales-director-data-security-emea-apj-340868)
+
+### Growth generalist @ Slingshotai
 - **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** machine learning, llm
-- [Apply / details](https://www.arbeitnow.ch/jobs/companies/harmattan-ai/aerodynamics-methodology-and-software-engineer-lausanne-418375)
+- **Matched:** machine learning
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/slingshotai/growth-generalist-london-188915)
 
-### Junior Data & AI Engineer (Finance) @ Prosus
+### Product Engineer (Backend) @ Granola
 - **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai engineer, machine learning, llm, genai
-- [Apply / details](https://www.arbeitnow.nl/jobs/companies/prosus/junior-data-ai-engineer-finance-amsterdam-39987)
+- **Matched:** llm
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/granola/product-engineer-backend-old-street-30386)
 
-### AI Engineer @ Cefetra Group BV
+### Data Scientist, Enterprise Analytics @ gitlab
 - **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** ai engineer, llm, large language model
-- [Apply / details](https://www.arbeitnow.nl/jobs/companies/cefetra-group-bv/ai-engineer-rotterdam-303730)
+- **Matched:** machine learning, data scientist, mlops
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606)
 
-### Senior Manager, Capability Engineering & Customer Training, EMEA @ databricks
+### Senior HW Engineer – Signal and Power Integrity @ Lumai
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** machine learning
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-signal-and-power-integrity-headington-oxford-336606)
+
+### Senior HW Engineer – PCB Analog Design @ Lumai
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** machine learning
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-pcb-analog-design-headington-oxford-239890)
+
+### Creative Strategist & Producer (Meta Ads) @ Nous
+- **Source:** Arbeitnow · **Pay:** 💰 paid
+- **Matched:** llm
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/nous/creative-strategist-producer-meta-ads-london-49522)
+
+### Strategy Director - Creative Strategy, Financial Services @ oliver
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** artificial intelligence, genai
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/oliver/strategy-director-creative-strategy-financial-services-london-302482)
+
+### Senior Engineer @ Kaluza
+- **Source:** Arbeitnow · **Pay:** 💰 paid
+- **Matched:** machine learning
+- [Apply / details](https://www.arbeitnow.co.uk/jobs/companies/kaluza/senior-engineer-edinburgh-467382)
+
+### Senior Account Executive Life Sciences & Pharma @ celonis
+- **Source:** Arbeitnow · **Pay:** 🆓 unpaid
+- **Matched:** artificial intelligence
+- [Apply / details](https://www.arbeitnow.fr/jobs/companies/celonis/senior-account-executive-life-sciences-pharma-paris-130661)
+
+### Customer Success Specialist - France @ Nabla
 - **Source:** Arbeitnow · **Pay:** ❓ pay unknown
 - **Matched:** generative ai
-- [Apply / details](https://www.arbeitnow.nl/jobs/companies/databricks/senior-manager-capability-engineering-customer-training-emea-amsterdam-390385)
+- [Apply / details](https://www.arbeitnow.fr/jobs/companies/nabla/customer-success-specialist-france-paris-205617)
 
-### QA Engineer (EN) @ YoungOnes
+### Voice Talent Required - French (female) - Remote @ LILT (Production)
 - **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** automation engineer, test automation
-- [Apply / details](https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-en-breda-216701)
+- **Matched:** artificial intelligence
+- [Apply / details](https://www.arbeitnow.fr/jobs/companies/lilt-production/voice-talent-required-french-female-remote-paris-191483)
 
-### QA Engineer (NL) @ YoungOnes
+### Senior Software Engineer, Understanding @ Algolia
 - **Source:** Arbeitnow · **Pay:** 💰 paid
-- **Matched:** automation engineer, test automation
-- [Apply / details](https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-nl-breda-74273)
+- **Matched:** machine learning
+- [Apply / details](https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133)
 
-### Stage AI Developer @ ACT.agency
+### Account Executive, New Business @ Anaplan
+- **Source:** Arbeitnow · **Pay:** 💰 paid
+- **Matched:** artificial intelligence
+- [Apply / details](https://www.arbeitnow.fr/jobs/companies/anaplan/account-executive-new-business-paris-321140)
+
+### Senior Data Product Manager - Growth @ Voodoo
+- **Source:** Arbeitnow · **Pay:** 💰 paid
+- **Matched:** machine learning, data scientist
+- [Apply / details](https://www.arbeitnow.fr/jobs/companies/voodoo/senior-data-product-manager-growth-paris-103784)
+
+### Senior Software Engineer — AI-Native Engineering (XTM Foundation) @ Filigran
+- **Source:** Arbeitnow · **Pay:** 🆓 unpaid
+- **Matched:** llm
+- [Apply / details](https://www.arbeitnow.fr/jobs/companies/filigran/senior-software-engineer-ai-native-engineering-xtm-foundation-france-305182)
+
+### Senior AI Engineer Kunden-Service @ QuBit Consulting & Solutions AG
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** ai engineer, llm, generative ai, mlops, prompt engineer
+- [Apply / details](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704)
+
+### Senior IT & Cybersecurity Auditor @ SwissPeak Partners GmbH
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** machine learning, artificial intelligence
+- [Apply / details](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-it-cybersecurity-auditor-basel-136802)
+
+### AI Software Architect @ SwissPeak Partners GmbH
+- **Source:** Arbeitnow · **Pay:** ❓ pay unknown
+- **Matched:** machine learning
+- [Apply / details](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/ai-software-architect-zurich-481996)
+
+### Embedded Controls Software Engineer @ DeWarmte
 - **Source:** Arbeitnow · **Pay:** 💰 paid
 - **Matched:** llm
-- [Apply / details](https://www.arbeitnow.nl/jobs/companies/actagency/stage-ai-developer-amsterdam-308062)
+- [Apply / details](https://www.arbeitnow.nl/jobs/companies/dewarmte/embedded-controls-software-engineer-the-hague-233662)
 
-### MetaMask: NOC Engineer @ MetaMask
+### Lemon.io: Senior Magento Developer @ Lemon.io
 - **Source:** WeWorkRemotely · **Pay:** ❓ pay unknown
-- **Matched:** artificial intelligence
-- [Apply / details](https://weworkremotely.com/remote-jobs/metamask-noc-engineer)
+- **Matched:** machine learning, llm, mlops, qa automation
+- [Apply / details](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer)
 
-### Principal / Tech Lead Data Scientist @ Dante Security
-- **Source:** Next Play · **Pay:** ❓ pay unknown
-- **Matched:** data scientist
-- [Apply / details](https://nextplay.so/jobs/e0629078-c04f-4cfc-b1e4-603731a1c0cd)
+### BeyondTrust: Sr Sales Ops Analyst @ BeyondTrust
+- **Source:** WeWorkRemotely · **Pay:** 💰 paid
+- **Matched:** ai/ml
+- [Apply / details](https://weworkremotely.com/remote-jobs/beyondtrust-sr-sales-ops-analyst)
 
-### Data Scientist, Education Systems and Policy @ American Institutes for Research
+### Anthropic: Data Center Controls Engineer @ Anthropic
+- **Source:** WeWorkRemotely · **Pay:** 💰 paid
+- **Matched:** ai/ml
+- [Apply / details](https://weworkremotely.com/remote-jobs/anthropic-data-center-controls-engineer)
+
+### Senior Machine Learning Engineer, User Simulation and Advanced Synthetic Data Ge @ NVIDIA
+- **Source:** Himalayas · **Pay:** ❓ pay unknown
+- **Matched:** machine learning
+- [Apply / details](https://himalayas.app/companies/nvidia/jobs/senior-machine-learning-engineer-user-simulation-and-advanced-synthetic-data-ge)
+
+### Senior AI/ML Engineer (GenAI, AWS) @ Provectus
+- **Source:** Himalayas · **Pay:** ❓ pay unknown
+- **Matched:** ml engineer, genai, ai/ml
+- [Apply / details](https://himalayas.app/companies/provectus/jobs/senior-ai-ml-engineer-genai-aws-5990565264)
+
+### Principal Data Scientist - Insights & Intelligence (i2) @ Northrop Grumman
 - **Source:** Himalayas · **Pay:** ❓ pay unknown
 - **Matched:** data scientist
-- [Apply / details](https://himalayas.app/companies/american-institutes-for-research/jobs/data-scientist-education-systems-and-policy-1373556206)
+- [Apply / details](https://himalayas.app/companies/northrop-grumman/jobs/principal-data-scientist-insights-intelligence-i2)
 
-### Machine Learning Engineer @ Fusemachines
+### Senior AI/ML Engineer (GenAI, AWS) @ Provectus
 - **Source:** Himalayas · **Pay:** ❓ pay unknown
-- **Matched:** machine learning, llm
-- [Apply / details](https://himalayas.app/companies/fusemachines/jobs/machine-learning-engineer-4645504125)
+- **Matched:** ml engineer, genai, ai/ml
+- [Apply / details](https://himalayas.app/companies/provectus/jobs/senior-ai-ml-engineer-genai-aws)
 
-### Senior Databricks AI Engineer @ Look4IT
+### Vietnamese Language Specialist – AI Trainer @ Invisible Technologies
 - **Source:** Himalayas · **Pay:** ❓ pay unknown
-- **Matched:** ai engineer
-- [Apply / details](https://himalayas.app/companies/look4it/jobs/senior-databricks-ai-engineer)
-
-### Junior Full Stack AI Engineer @ Mogo Finance Technology Inc.
-- **Source:** Himalayas · **Pay:** ❓ pay unknown
-- **Matched:** ai engineer
-- [Apply / details](https://himalayas.app/companies/mogo-finance-technology-inc/jobs/junior-full-stack-ai-engineer)
-
-## ⚠️ Demoted — closed, or doesn't fit your rules (1)
-
-### Machine Learning & AI Internship @ Pennylane 🎓
-- **Source:** Next Play · posting looks closed (“job not found” on the page)
-- [Apply / details](https://nextplay.so/jobs/2cc07e28-26f9-4ebf-8b98-e02c356dbae1)
+- **Matched:** nlp
+- [Apply / details](https://himalayas.app/companies/inv/jobs/vietnamese-language-specialist-ai-trainer)
 
 ---
 _✔ verified = the posting page was fetched live during this run and still looks open and no eligibility blocker was found in the full text; pay labels may have been corrected from the full text._
